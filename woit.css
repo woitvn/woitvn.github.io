@@ -2,6 +2,14 @@
 body{
     background-color: antiquewhite;/*color del fondo*/
     color: black;/*color del texto*/
+    padding-left: 30%;
+    padding-right: 30%;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: justify;
 }
 .section_prueba{
     background-color: blue;
@@ -24,6 +32,9 @@ img{
     border-radius: 10px;
     padding: 10px;
     margin-bottom: 20px;
+}
+.personajes p{
+    text-align: center;
 }
 .personajes ul {
   display: flex;
