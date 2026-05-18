@@ -1,0 +1,44 @@
+/*body es todo el cuerpo*/
+body{
+    background-color: antiquewhite;/*color del fondo*/
+    color: black;/*color del texto*/
+}
+.section_prueba{
+    background-color: blue;
+}
+.section_prueba p{
+    color:antiquewhite;
+}
+.section_prueba a{
+    color:brown;
+    text-decoration: none; /*cómo se ve el enlace*/
+}
+img{
+    margin: 10px;
+    width: 75%;
+}
+.personajes{
+    color: antiquewhite;
+    text-align: center;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.personajes ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  color: black;
+}
+.rush{
+    color: rgb(255, 145, 0);
+}
+.timmy{
+    color: rgb(101, 192, 238);
+}
+.texto_rojo{
+    color: red;
+}
