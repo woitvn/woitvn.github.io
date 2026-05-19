@@ -2,8 +2,8 @@
 body{
     background-color: antiquewhite;/*color del fondo*/
     color: black;/*color del texto*/
-    padding-left: 30%;
-    padding-right: 30%;
+    padding-left: 27%;
+    padding-right: 27%;
 }
 h1{
     text-align: center;
@@ -49,6 +49,18 @@ img{
 }
 .timmy{
     color: rgb(101, 192, 238);
+}
+.natro{
+    color: rgb(255, 234, 0);
+}
+.silvia{
+    color: rgb(67, 208, 67);
+}
+.sol{
+    color: blue;
+}
+.laotra{
+    color: rgb(175, 13, 13);
 }
 .texto_rojo{
     color: red;
